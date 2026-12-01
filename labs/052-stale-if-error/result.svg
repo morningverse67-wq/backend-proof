@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="350" viewBox="0 0 840 350" role="img" aria-labelledby="title">
+<title id="title">Stale-if-error: stale reads and errors during outage</title>
+<rect width="840" height="350" fill="#fff"/>
+<g font-family="system-ui,sans-serif" fill="#182334">
+<text x="24" y="38" font-size="24">Stale-if-error: stale reads vs errors during outage</text>
+<text x="24" y="67">600 ms outage · 1 read per ms · cooldown 100 ms after failed origin call</text>
+<text x="24" y="105">Stale window</text>
+<text x="150" y="105">Stale reads (max 600)</text>
+<text x="470" y="105">Errors (max 600)</text>
+<text x="24" y="149">0 ms</text>
+<rect x="150" y="133" width="220" height="20" rx="4" fill="#edf0f4"/>
+<rect x="150" y="133" width="0.37" height="20" rx="4" fill="#b45309"/>
+<text x="382" y="149">1 (0.2%)</text>
+<rect x="470" y="133" width="220" height="20" rx="4" fill="#edf0f4"/>
+<rect x="470" y="133" width="219.63" height="20" rx="4" fill="#dc2626"/>
+<text x="702" y="149">599 (99.8%)</text>
+<text x="24" y="200">100 ms</text>
+<rect x="150" y="184" width="220" height="20" rx="4" fill="#edf0f4"/>
+<rect x="150" y="184" width="37.03" height="20" rx="4" fill="#b45309"/>
+<text x="382" y="200">101 (16.8%)</text>
+<rect x="470" y="184" width="220" height="20" rx="4" fill="#edf0f4"/>
+<rect x="470" y="184" width="182.97" height="20" rx="4" fill="#dc2626"/>
+<text x="702" y="200">499 (83.2%)</text>
+<text x="24" y="251">500 ms</text>
+<rect x="150" y="235" width="220" height="20" rx="4" fill="#edf0f4"/>
+<rect x="150" y="235" width="183.70" height="20" rx="4" fill="#b45309"/>
+<text x="382" y="251">501 (83.5%)</text>
+<rect x="470" y="235" width="220" height="20" rx="4" fill="#edf0f4"/>
+<rect x="470" y="235" width="36.30" height="20" rx="4" fill="#dc2626"/>
+<text x="702" y="251">99 (16.5%)</text>
+<text x="24" y="302">1000 ms</text>
+<rect x="150" y="286" width="220" height="20" rx="4" fill="#edf0f4"/>
+<rect x="150" y="286" width="220.00" height="20" rx="4" fill="#b45309"/>
+<text x="382" y="302">600 (100.0%)</text>
+<rect x="470" y="286" width="220" height="20" rx="4" fill="#edf0f4"/>
+<rect x="470" y="286" width="0.00" height="20" rx="4" fill="#dc2626"/>
+<text x="702" y="302">0 (0.0%)</text>
+</g></svg>
