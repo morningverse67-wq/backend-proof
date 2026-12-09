@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" font-family="sans-serif">
+<rect width="720" height="360" fill="white"/>
+<text x="20" y="30" font-size="16">배포 한 번에 끊기는 요청 수 (평균, 1,000회)</text>
+<text x="20" y="82.0" font-size="13">즉시 종료</text>
+<rect x="230" y="60.0" width="410.0" height="34.0" fill="#4a7bd1"/>
+<text x="646.0" y="82.0" font-size="13">20.47개 (p95 28)</text>
+<text x="20" y="136.0" font-size="13">우아한 종료 G=0.1초</text>
+<rect x="230" y="114.0" width="312.6" height="34.0" fill="#4a7bd1"/>
+<text x="548.6" y="136.0" font-size="13">15.61개 (p95 22)</text>
+<text x="20" y="190.0" font-size="13">우아한 종료 G=0.5초</text>
+<rect x="230" y="168.0" width="57.8" height="34.0" fill="#4a7bd1"/>
+<text x="293.8" y="190.0" font-size="13">2.88개 (p95 6)</text>
+<text x="20" y="244.0" font-size="13">우아한 종료 G=1초</text>
+<rect x="230" y="222.0" width="0.0" height="34.0" fill="#4a7bd1"/>
+<text x="236.0" y="244.0" font-size="13">0.00개 (p95 0)</text>
+<text x="20" y="298.0" font-size="13">우아한 종료 G=30초</text>
+<rect x="230" y="276.0" width="0.0" height="34.0" fill="#4a7bd1"/>
+<text x="236.0" y="298.0" font-size="13">0.00개 (p95 0)</text>
+</svg>
