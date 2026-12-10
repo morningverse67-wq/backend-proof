@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" font-family="sans-serif">
+<rect width="720" height="360" fill="white"/>
+<text x="20" y="30" font-size="16">요청 지연 p99 (초당 250요청, 60초 × 20회)</text>
+<text x="20" y="100.0" font-size="13">샘플링 100%</text>
+<rect x="230" y="60.0" width="290.0" height="70.0" fill="#4a7bd1"/>
+<text x="526.0" y="100.0" font-size="13">p99 43.2ms · 로그 1252줄/초</text>
+<text x="20" y="190.0" font-size="13">샘플링 10%</text>
+<rect x="230" y="150.0" width="69.2" height="70.0" fill="#4a7bd1"/>
+<text x="305.2" y="190.0" font-size="13">p99 10.3ms · 로그 125줄/초</text>
+<text x="20" y="280.0" font-size="13">샘플링 1%</text>
+<rect x="230" y="240.0" width="61.2" height="70.0" fill="#4a7bd1"/>
+<text x="297.2" y="280.0" font-size="13">p99 9.1ms · 로그 13줄/초</text>
+</svg>
