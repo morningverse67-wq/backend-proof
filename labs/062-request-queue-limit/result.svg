@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" font-family="sans-serif">
+<rect width="720" height="360" fill="white"/>
+<text x="20" y="30" font-size="16">받은 요청 지연 p99 (초당 300요청, 60초 × 20회)</text>
+<text x="20" y="100.0" font-size="13">큐 제한 없음</text>
+<rect x="230" y="60.0" width="228.5" height="70.0" fill="#4a7bd1"/>
+<text x="464.5" y="100.0" font-size="13">p99 72.2ms · 거절 0.0%</text>
+<text x="20" y="190.0" font-size="13">시스템 안 50개까지</text>
+<rect x="230" y="150.0" width="230.0" height="70.0" fill="#4a7bd1"/>
+<text x="466.0" y="190.0" font-size="13">p99 72.6ms · 거절 0.0%</text>
+<text x="20" y="280.0" font-size="13">시스템 안 10개까지</text>
+<rect x="230" y="240.0" width="94.9" height="70.0" fill="#4a7bd1"/>
+<text x="330.9" y="280.0" font-size="13">p99 30.0ms · 거절 1.8%</text>
+</svg>
