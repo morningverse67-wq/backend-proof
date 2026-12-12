@@ -106,7 +106,7 @@ python3 labs/010-lost-update-optimistic-lock/main.py   # +1 요청 1,600번 중 
 
 ### 서비스에서 쓴 곳
 
-공개 저장소 [carryon-app](https://github.com/morningverse67-wq/carryon-app)의 웹사이트 통계 서버(Cloudflare Pages Functions + D1)를 직접 운영하며 같은 방식으로 확인한 일이에요.
+CarryOn 웹사이트 통계 서버(Cloudflare Pages Functions + D1, 저장소는 비공개)를 직접 운영하며 같은 방식으로 확인한 일이에요.
 
 - 배포 점검 요청이 다운로드 통계에 섞였던 일을 점검용 표시와 테스트 26개로 정리했어요(`lib/stats.test.mjs`).
 - 하루 단위 통계가 UTC와 한국 날짜 사이에서 어긋나는 문제를, 저장 시점부터 한국 날짜로 적는 방식으로 풀었어요.
