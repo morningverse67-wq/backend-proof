@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">장애 중 의존성 호출 수</title>
+<desc id="desc">클라이언트 100개, 장애 20초 동안 의존성이 부른 호출 수 평균</desc>
+<rect width="720" height="330" fill="white"/>
+<text x="20" y="30" font-size="16">장애 20초 동안 의존성에 간 호출 수 (클라이언트 100개, 10회 평균)</text>
+<text x="20" y="103.3" font-size="14">재시도 없음</text>
+<rect x="210" y="70.0" width="105.3" height="56.7" fill="#94a3b8"/>
+<text x="323.3" y="103.3" font-size="13">2,023건 · 초당 최고 122건</text>
+<text x="20" y="180.0" font-size="14">재시도만</text>
+<rect x="210" y="146.7" width="310.0" height="56.7" fill="#e0654e"/>
+<text x="528.0" y="180.0" font-size="13">5,955건 · 초당 최고 351건</text>
+<text x="20" y="256.7" font-size="14">재시도 + 서킷 브레이커</text>
+<rect x="210" y="223.3" width="2.0" height="56.7" fill="#4a7bd1"/>
+<text x="220.0" y="256.7" font-size="13">8건 · 초당 최고 5건</text>
+<text x="20" y="316" font-size="12" fill="#555">시뮬레이션 결과. 장애 구간 20~40초, 재시도 최대 3번, 서킷은 연속 5번 실패 후 5초 열림.</text>
+</svg>
