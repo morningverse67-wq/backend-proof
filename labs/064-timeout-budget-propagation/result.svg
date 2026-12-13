@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260" font-family="sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">마감 뒤 낭비된 일</title>
+<desc id="desc">클라이언트가 떠난 뒤 단계들이 쓴 시간, 요청당 평균</desc>
+<rect width="720" height="260" fill="white"/>
+<text x="20" y="30" font-size="16">클라이언트가 떠난 뒤 단계가 쓴 시간 (요청당 평균, 10,000건)</text>
+<text x="20" y="107.5" font-size="14">고정 타임아웃</text>
+<rect x="190" y="70.0" width="300.0" height="65.0" fill="#e0654e"/>
+<text x="498.0" y="107.5" font-size="13">74.7ms · 성공 73.8%</text>
+<text x="20" y="192.5" font-size="14">예산 전파</text>
+<rect x="190" y="155.0" width="2.0" height="65.0" fill="#4a7bd1"/>
+<text x="200.0" y="192.5" font-size="13">0.0ms · 성공 73.8%</text>
+</svg>
