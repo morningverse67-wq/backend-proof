@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260" font-family="sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">장애 구간 평균 스레드 수</title>
+<desc id="desc">의존성이 죽은 30초 동안 요청이 붙잡은 스레드 수 평균</desc>
+<rect width="720" height="260" fill="white"/>
+<text x="20" y="30" font-size="16">장애 30초 동안 붙잡힌 평균 스레드 수 (초당 200건)</text>
+<text x="20" y="107.5" font-size="14">기다렸다 실패</text>
+<rect x="190" y="70.0" width="270.0" height="65.0" fill="#e0654e"/>
+<text x="468.0" y="107.5" font-size="13">383.4개 · 호출 5955건</text>
+<text x="20" y="192.5" font-size="14">차단기로 바로 실패</text>
+<rect x="190" y="155.0" width="20.2" height="65.0" fill="#4a7bd1"/>
+<text x="218.2" y="192.5" font-size="13">28.7개 · 호출 428건</text>
+</svg>
