@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260" font-family="sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">장애 20초 동안 의존성 호출 수</title>
+<desc id="desc">의존성이 죽은 20초 동안 정책별로 보낸 호출 수</desc>
+<rect width="720" height="260" fill="white"/>
+<text x="20" y="30" font-size="16">장애 20초 동안 의존성 호출 수 (초당 요청 100건)</text>
+<text x="20" y="93.3" font-size="14">재시도 없음</text>
+<rect x="190" y="70.0" width="90.0" height="36.7" fill="#8a94a6"/>
+<text x="288.0" y="93.3" font-size="13">2,015건 · 최대 초당 116건</text>
+<text x="20" y="150.0" font-size="14">요청당 재시도 3번</text>
+<rect x="190" y="126.7" width="270.0" height="36.7" fill="#e0654e"/>
+<text x="468.0" y="150.0" font-size="13">6,045건 · 최대 초당 348건</text>
+<text x="20" y="206.7" font-size="14">재시도 예산</text>
+<rect x="190" y="183.3" width="103.4" height="36.7" fill="#4a7bd1"/>
+<text x="301.4" y="206.7" font-size="13">2,316건 · 최대 초당 191건</text>
+</svg>
