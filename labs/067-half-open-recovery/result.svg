@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" font-family="sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">시험 호출 간격별 복구 시간</title>
+<desc id="desc">시험 호출 간격마다 서킷이 닫히기까지 걸린 시간과 장애 중 시험 호출 수</desc>
+<rect width="720" height="300" fill="white"/>
+<text x="20" y="30" font-size="16">시험 호출 간격별 복구 시간 (의존성은 30초에 살아남)</text>
+<text x="20" y="86.0" font-size="14">0.5초 간격</text>
+<rect x="200" y="70.0" width="13.0" height="22.0" fill="#4a7bd1"/>
+<text x="221.0" y="86.0" font-size="13">복구 1초 · 장애 중 시험 59건</text>
+<text x="20" y="128.0" font-size="14">1초 간격</text>
+<rect x="200" y="112.0" width="26.0" height="22.0" fill="#4a7bd1"/>
+<text x="234.0" y="128.0" font-size="13">복구 2초 · 장애 중 시험 29건</text>
+<text x="20" y="170.0" font-size="14">2초 간격</text>
+<rect x="200" y="154.0" width="52.0" height="22.0" fill="#4a7bd1"/>
+<text x="260.0" y="170.0" font-size="13">복구 4초 · 장애 중 시험 14건</text>
+<text x="20" y="212.0" font-size="14">5초 간격</text>
+<rect x="200" y="196.0" width="130.0" height="22.0" fill="#4a7bd1"/>
+<text x="338.0" y="212.0" font-size="13">복구 10초 · 장애 중 시험 5건</text>
+<text x="20" y="254.0" font-size="14">10초 간격</text>
+<rect x="200" y="238.0" width="260.0" height="22.0" fill="#4a7bd1"/>
+<text x="468.0" y="254.0" font-size="13">복구 20초 · 장애 중 시험 2건</text>
+</svg>
