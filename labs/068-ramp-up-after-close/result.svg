@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="220" viewBox="0 0 720 220" font-family="sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">램프업 전략별 60초 동안 재차단 횟수</title>
+<desc id="desc">한꺼번에 흘리면 재차단이 반복되고 단계적으로 올리면 재차단이 없다</desc>
+<rect width="720" height="220" fill="white"/>
+<text x="20" y="30" font-size="16">전략별 60초 동안 재차단 횟수 (의존성 정상 용량 초당 60건)</text>
+<text x="20" y="100.0" font-size="14">한꺼번에 100건</text>
+<rect x="200" y="70.0" width="260.0" height="50.0" fill="#4a7bd1"/>
+<text x="468.0" y="100.0" font-size="13">재차단 10번 · 정상 응답 600건</text>
+<text x="20" y="170.0" font-size="14">10건부터 단계적으로</text>
+<rect x="200" y="140.0" width="2.0" height="50.0" fill="#4a7bd1"/>
+<text x="210.0" y="170.0" font-size="13">재차단 0번 · 정상 응답 2,850건</text>
+</svg>
