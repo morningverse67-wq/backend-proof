@@ -32,7 +32,7 @@ python3 labs/010-lost-update-optimistic-lock/main.py   # +1 요청 1,600번 중 
 각 폴더의 `README.md`는 문제 → 실험 → 결과 → 배운 점 순서이고, 수치는 직접 돌린 값만 적어요. 환경에 따라 달라질 수 있다는 점도 함께 적어 둬요.
 
 <details>
-<summary>전체 67개 목록</summary>
+<summary>전체 68개 목록</summary>
 
 | # | 주제 | 결과 한 줄 |
 |---|---|---|
