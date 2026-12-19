@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">세마포어 대기 한도별 거절 건수</title>
+<desc id="desc">초당 100건, 처리 100밀리초에서 칸 수 8, 9, 10개와 대기 한도 200, 1000밀리초를 비교한다.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="30" font-size="16">60초 거절 건수 · 요청 100건/초 · 처리 100ms</text>
+<text x="20" y="81" font-size="14">8칸 · 200ms</text>
+<rect x="230" y="62" width="330.0" height="27" fill="#4a7bd1"/>
+<text x="568.0" y="81" font-size="13">거절 1,184건 · p99 200ms</text>
+<text x="20" y="121" font-size="14">8칸 · 1000ms</text>
+<rect x="230" y="102" width="312.2" height="27" fill="#4a7bd1"/>
+<text x="550.2" y="121" font-size="13">거절 1,120건 · p99 1000ms</text>
+<text x="20" y="161" font-size="14">9칸 · 200ms</text>
+<rect x="230" y="142" width="162.2" height="27" fill="#4a7bd1"/>
+<text x="400.2" y="161" font-size="13">거절 582건 · p99 200ms</text>
+<text x="20" y="201" font-size="14">9칸 · 1000ms</text>
+<rect x="230" y="182" width="142.1" height="27" fill="#4a7bd1"/>
+<text x="380.1" y="201" font-size="13">거절 510건 · p99 1000ms</text>
+<text x="20" y="241" font-size="14">10칸 · 200ms</text>
+<rect x="230" y="222" width="2.0" height="27" fill="#4a7bd1"/>
+<text x="240.0" y="241" font-size="13">거절 0건 · p99 0ms</text>
+<text x="20" y="281" font-size="14">10칸 · 1000ms</text>
+<rect x="230" y="262" width="2.0" height="27" fill="#4a7bd1"/>
+<text x="240.0" y="281" font-size="13">거절 0건 · p99 0ms</text>
+</svg>
