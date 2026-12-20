@@ -79,7 +79,7 @@
 - [x] 직렬화 비용: json vs pickle vs struct (028)
 - [x] Bloom filter로 존재 여부 빠르게 거르기 (029)
 - [x] Consistent hashing과 노드 추가 시 키 이동량 (030)
-- [ ] 고유 값 세기: set vs HyperLogLog (메모리와 오차)
+- [x] 고유 값 세기: set vs HyperLogLog (메모리와 오차) (071)
 - [ ] API 요청 마감 시간: 전체 timeout과 단계별 timeout에서 늦게 끝나는 호출 수
 
 ## 메시징
