@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="200" font-family="sans-serif" font-size="13">
+<rect width="760" height="200" fill="white"/>
+<text x="20" y="28" font-size="15" font-weight="bold">배치 200개 재시도 때 보낸 건수</text>
+<text x="20" y="80">전체 재시도</text>
+<rect x="190" y="60" width="380.0" height="30" fill="#4a7fb0"/>
+<text x="576.0" y="80">267,800건 · 호출 2,678회</text>
+<text x="20" y="136">실패 건만 재시도</text>
+<rect x="190" y="116" width="29.2" height="30" fill="#4a7fb0"/>
+<text x="225.2" y="136">20,592건 · 호출 412회</text>
+</svg>
