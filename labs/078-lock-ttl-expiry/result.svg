@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" font-family="sans-serif" font-size="13">
+<rect width="760" height="300" fill="white"/>
+<text x="20" y="28" font-size="15" font-weight="bold">락 TTL별 겹쳐 도는 실행 건수</text>
+<text x="20" y="79">TTL 5초</text>
+<rect x="150" y="60" width="360.0" height="28" fill="#4a7fb0"/>
+<text x="516.0" y="79">346건 · 실행 720건</text>
+<text x="20" y="123">TTL 10초</text>
+<rect x="150" y="104" width="260.1" height="28" fill="#4a7fb0"/>
+<text x="416.1" y="123">250건 · 실행 644건</text>
+<text x="20" y="167">TTL 30초</text>
+<rect x="150" y="148" width="73.9" height="28" fill="#4a7fb0"/>
+<text x="229.9" y="167">71건 · 실행 511건</text>
+<text x="20" y="211">TTL 60초</text>
+<rect x="150" y="192" width="0.0" height="28" fill="#4a7fb0"/>
+<text x="156.0" y="211">0건 · 실행 482건</text>
+<text x="20" y="255">TTL 120초</text>
+<rect x="150" y="236" width="0.0" height="28" fill="#4a7fb0"/>
+<text x="156.0" y="255">0건 · 실행 482건</text>
+</svg>
