@@ -26,7 +26,7 @@ python3 main.py --write-svg  # result.svg 다시 그리기
 | 조회 후 INSERT/UPDATE | 1,000 | 1,000 | 98 |
 | INSERT ... ON CONFLICT | 0 | 0 | 45 |
 
-<sub>Python 3.13.12, SQLite 3.50.4, macOS arm64. 경합 수치는 고정된 순서라 매번 같고, ms는 실행마다 달라진다(같은 코드를 여러 번 돌렸을 때 조회 후 쓰기 98~148, ON CONFLICT 45~62).</sub>
+<sub>Python 3.13.12, SQLite 3.50.4, macOS arm64. 경합 수치는 고정된 순서라 매번 같고, ms는 실행마다 달라진다(같은 코드를 여러 번 돌렸을 때 조회 후 쓰기 98\~148, ON CONFLICT 45\~62).</sub>
 
 ## 배운 점
 

@@ -31,7 +31,7 @@ python3 main.py --write-svg  # result.svg 다시 그리기
 | INDEX(user_id) | 있음 | 8,295 | 192.8 |
 | INDEX(user_id, created_at) | 없음 | 133 | 4.5 |
 
-<sub>Python 3.13.12, SQLite 3.50.4, macOS arm64. 실행 계획과 VM 단계 수는 매번 같고, ms는 실행마다 달라진다(여러 번 돌려 192.8~249.6 / 4.5~6.6).</sub>
+<sub>Python 3.13.12, SQLite 3.50.4, macOS arm64. 실행 계획과 VM 단계 수는 매번 같고, ms는 실행마다 달라진다(여러 번 돌려 192.8\~249.6 / 4.5\~6.6).</sub>
 
 ## 배운 점
 

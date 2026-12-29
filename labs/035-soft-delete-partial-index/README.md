@@ -28,7 +28,7 @@ python3 main.py --write-svg  # result.svg 다시 그리기
 | 전체 UNIQUE(email) | 757 | 1,000 | 1,000 | 8.1 |
 | 부분 UNIQUE(email) WHERE deleted_at IS NULL | 74 | 0 | 1,000 | 6.0 |
 
-<sub>Python 3.13.12, SQLite 3.50.4, macOS arm64. 페이지 수와 오류 건수는 매번 같고, ms는 실행마다 조금씩 달라진다(여러 번 돌려 전체 7.9~8.2, 부분 5.9~6.4).</sub>
+<sub>Python 3.13.12, SQLite 3.50.4, macOS arm64. 페이지 수와 오류 건수는 매번 같고, ms는 실행마다 조금씩 달라진다(여러 번 돌려 전체 7.9\~8.2, 부분 5.9\~6.4).</sub>
 
 ## 배운 점
 
