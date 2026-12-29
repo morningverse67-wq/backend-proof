@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="230" font-family="sans-serif" font-size="13">
+<rect width="760" height="230" fill="white"/>
+<text x="20" y="28" font-size="15" font-weight="bold">같은 키 안에서 순서가 뒤바뀐 쌍 수</text>
+<text x="20" y="79">아무 소비자나</text>
+<rect x="150" y="60" width="360.0" height="28" fill="#4a7fb0"/>
+<text x="516.0" y="79">49쌍 · 전체 1018.5ms</text>
+<text x="20" y="127">키 파티션</text>
+<rect x="150" y="108" width="0.0" height="28" fill="#4a7fb0"/>
+<text x="156.0" y="127">0쌍 · 전체 1182.8ms</text>
+</svg>
