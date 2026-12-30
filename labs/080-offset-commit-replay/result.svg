@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" font-family="sans-serif" font-size="13">
+<rect width="760" height="330" fill="white"/>
+<text x="20" y="28" font-size="15" font-weight="bold">537번째에 죽었을 때 다시 처리된 건수</text>
+<text x="20" y="76">커밋 1건마다</text>
+<rect x="150" y="60" width="0.0" height="22" fill="#4a7fb0"/>
+<text x="156.0" y="76">0건 · 평균 0.0건</text>
+<text x="20" y="116">커밋 10건마다</text>
+<rect x="150" y="100" width="18.4" height="22" fill="#4a7fb0"/>
+<text x="174.4" y="116">7건 · 평균 4.5건</text>
+<text x="20" y="156">커밋 50건마다</text>
+<rect x="150" y="140" width="97.2" height="22" fill="#4a7fb0"/>
+<text x="253.2" y="156">37건 · 평균 24.5건</text>
+<text x="20" y="196">커밋 100건마다</text>
+<rect x="150" y="180" width="97.2" height="22" fill="#4a7fb0"/>
+<text x="253.2" y="196">37건 · 평균 49.5건</text>
+<text x="20" y="236">커밋 200건마다</text>
+<rect x="150" y="220" width="360.0" height="22" fill="#4a7fb0"/>
+<text x="516.0" y="236">137건 · 평균 99.6건</text>
+<text x="20" y="276">커밋 500건마다</text>
+<rect x="150" y="260" width="97.2" height="22" fill="#4a7fb0"/>
+<text x="253.2" y="276">37건 · 평균 249.7건</text>
+</svg>
