@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" font-family="sans-serif" font-size="13">
+<rect width="760" height="330" fill="white"/>
+<text x="20" y="28" font-size="15" font-weight="bold">묶음 크기별 메시지 한 건당 전송 바이트</text>
+<text x="20" y="76">묶음 1건</text>
+<rect x="150" y="60" width="360.0" height="22" fill="#4a7fb0"/>
+<text x="516.0" y="76">218.9 B</text>
+<text x="20" y="116">묶음 10건</text>
+<rect x="150" y="100" width="101.0" height="22" fill="#4a7fb0"/>
+<text x="257.0" y="116">61.4 B</text>
+<text x="20" y="156">묶음 50건</text>
+<rect x="150" y="140" width="52.2" height="22" fill="#4a7fb0"/>
+<text x="208.2" y="156">31.8 B</text>
+<text x="20" y="196">묶음 100건</text>
+<rect x="150" y="180" width="44.4" height="22" fill="#4a7fb0"/>
+<text x="200.4" y="196">27.0 B</text>
+<text x="20" y="236">묶음 500건</text>
+<rect x="150" y="220" width="37.0" height="22" fill="#4a7fb0"/>
+<text x="193.0" y="236">22.5 B</text>
+<text x="20" y="276">묶음 1000건</text>
+<rect x="150" y="260" width="36.0" height="22" fill="#4a7fb0"/>
+<text x="192.0" y="276">21.9 B</text>
+</svg>
