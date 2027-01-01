@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" font-family="sans-serif" font-size="13">
+<rect width="760" height="430" fill="white"/>
+<text x="20" y="28" font-size="15" font-weight="bold">묶음 크기별 메시지 최대 대기 시간 (ms)</text>
+<text x="20" y="50">200건/초, 시간 제한 없음 · 막대 끝 숫자는 최대값, 옆 숫자는 평균</text>
+<text x="20" y="85">묶음 1건</text>
+<rect x="170" y="70" width="0.0" height="20" fill="#4a7fb0"/>
+<text x="176.0" y="85">최대 0ms · 평균 0.0ms</text>
+<text x="20" y="147">묶음 10건</text>
+<rect x="170" y="132" width="11.6" height="20" fill="#4a7fb0"/>
+<text x="187.6" y="147">최대 98ms · 평균 22.2ms</text>
+<text x="20" y="209">묶음 50건</text>
+<rect x="170" y="194" width="41.2" height="20" fill="#4a7fb0"/>
+<text x="217.2" y="209">최대 347ms · 평균 124.3ms</text>
+<text x="20" y="271">묶음 100건</text>
+<rect x="170" y="256" width="70.0" height="20" fill="#4a7fb0"/>
+<text x="246.0" y="271">최대 590ms · 평균 250.5ms</text>
+<text x="20" y="333">묶음 500건</text>
+<rect x="170" y="318" width="320.0" height="20" fill="#4a7fb0"/>
+<text x="496.0" y="333">최대 2700ms · 평균 1285.2ms</text>
+</svg>
